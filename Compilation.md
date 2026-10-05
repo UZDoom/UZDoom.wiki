@@ -26,6 +26,7 @@ For libraries, you need the development headers of:
 * libvpx
 * libwebp
 * wayland++
+* glib
 
 Below are a list of packages for a number of distros:
 
