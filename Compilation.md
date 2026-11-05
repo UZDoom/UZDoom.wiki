@@ -116,16 +116,27 @@ pacman -S     \
 </details>
 
 <details><summary>Void</summary>
-<!-- Packages updated TODO -->
+<a name="linux-void"></a>
+<!-- Packages updated 2026/11/04 -->
 
 ```shell
 # tools
 
-# TODO
+sudo xbps-install -S \
+  base-devel         \
+  cmake              \
+  git                \
+  ninja
 
 # dependencies
 
-# TODO
+sudo xbps-install -S \
+  glib-devel         \
+  libgomp-devel      \
+  libopenal-devel    \
+  libvpx-devel       \
+  libwebp-devel      \
+  SDL2-devel
 ```
 </details>
 
