@@ -32,6 +32,8 @@ Below are a list of packages for a number of distros:
 <details><summary>Debian</summary>
 <!-- Packages updated 2026/11/04 -->
 
+#### Debian Linux
+Also valid for Ubuntu / Mint
 ```shell
 # tools
 
@@ -56,6 +58,7 @@ sudo apt-get install \
 <details><summary>Fedora</summary>
 <!-- Packages updated 2026/11/04 -->
 
+#### Fedora Linux
 ```shell
 # tools
 
@@ -80,6 +83,7 @@ sudo dnf install    \
 <details><summary>Arch</summary>
 <!-- Packages updated 2026/11/04 -->
 
+#### Arch Linux
 ```shell
 # tools
 
@@ -104,6 +108,7 @@ pacman -S     \
 <details><summary>SUSE</summary>
 <!-- Packages updated TODO -->
 
+#### SUSE Linux
 ```shell
 # tools
 
@@ -116,9 +121,9 @@ pacman -S     \
 </details>
 
 <details><summary>Void</summary>
-<a name="linux-void"></a>
 <!-- Packages updated 2026/11/04 -->
 
+#### Void Linux
 ```shell
 # tools
 
@@ -143,6 +148,7 @@ sudo xbps-install -S \
 <details><summary>Nix</summary>
 <!-- Packages updated TODO -->
 
+#### Nix
 ```shell
 # tools
 
@@ -157,6 +163,7 @@ sudo xbps-install -S \
 <details><summary>Gentoo</summary>
 <!-- Packages updated TODO -->
 
+#### Gentoo
 ```shell
 # tools
 
@@ -171,6 +178,7 @@ sudo xbps-install -S \
 <details><summary>Alpine</summary>
 <!-- Packages updated TODO -->
 
+#### Alpine
 ```shell
 # tools
 
