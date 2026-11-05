@@ -9,7 +9,7 @@ stub
 ### Tools/Dependencies
 
 <!-- If changing requirements or distro-specific package lists, please update the date for that section -->
-<!-- Requirements updated 2025/11/20 -->
+<!-- Requirements updated 2026/11/04 -->
 
 For tooling, you need:
 * a modern c++ compiler
@@ -20,26 +20,25 @@ For tooling, you need:
 
 For libraries, you need the development headers of:
 * bzip2
+* glib
+* libvpx
+* libwebp
 * OpenMP
 * OpenAL
 * SDL2
-* libvpx
-* libwebp
-* wayland++
-* glib
 
 Below are a list of packages for a number of distros:
 
 <details><summary>Debian</summary>
-<!-- Packages updated 2025/11/20 -->
+<!-- Packages updated 2026/11/04 -->
 
 ```shell
 # tools
 
 sudo apt-get install \
   build-essential    \
-  git                \
   cmake              \
+  git                \
   ninja-build
 
 # dependencies
@@ -50,37 +49,46 @@ sudo apt-get install \
   libopenal-dev      \
   libsdl2-dev        \
   libvpx-dev         \
-  libwebp-dev        \
-  waylandpp-dev
+  libwebp-dev
 ```
 
 </details>
 
 <details><summary>Fedora</summary>
-<!-- Packages updated 2025/11/20 -->
+<!-- Packages updated 2026/11/04 -->
 
 ```shell
 # tools
 
-# TODO
+sudo dnf install \
+  @c-development \
+  cmake          \
+  git            \
+  ninja-build
 
 # dependencies
 
-# TODO
+sudo dnf install    \
+  bzip2-devel       \
+  glib2-devel       \
+  libvpx-devel      \
+  libwebp-devel     \
+  openal-soft-devel \
+  sdl2-compat-devel
 ```
 
 </details>
 
 <details><summary>Arch</summary>
-<!-- Packages updated 2025/11/20 -->
+<!-- Packages updated 2026/11/04 -->
 
 ```shell
 # tools
 
 pacman -S    \
   base-devel \
-  git        \
   cmake      \
+  git        \
   ninja
 
 # dependencies
@@ -91,8 +99,7 @@ pacman -S     \
   openal      \
   sdl2-compat \
   libvpx      \
-  libwebp     \
-  waylandpp
+  libwebp
 ```
 
 </details>
