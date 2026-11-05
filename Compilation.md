@@ -51,7 +51,6 @@ sudo apt-get install \
   libvpx-dev         \
   libwebp-dev
 ```
-
 </details>
 
 <details><summary>Fedora</summary>
@@ -76,7 +75,6 @@ sudo dnf install    \
   openal-soft-devel \
   sdl2-compat-devel
 ```
-
 </details>
 
 <details><summary>Arch</summary>
@@ -101,11 +99,10 @@ pacman -S     \
   libvpx      \
   libwebp
 ```
-
 </details>
 
 <details><summary>SUSE</summary>
-<!-- Packages updated 2025/11/20 -->
+<!-- Packages updated TODO -->
 
 ```shell
 # tools
@@ -116,7 +113,62 @@ pacman -S     \
 
 # TODO
 ```
+</details>
 
+<details><summary>Void</summary>
+<!-- Packages updated TODO -->
+
+```shell
+# tools
+
+# TODO
+
+# dependencies
+
+# TODO
+```
+</details>
+
+<details><summary>Nix</summary>
+<!-- Packages updated TODO -->
+
+```shell
+# tools
+
+# TODO
+
+# dependencies
+
+# TODO
+```
+</details>
+
+<details><summary>Gentoo</summary>
+<!-- Packages updated TODO -->
+
+```shell
+# tools
+
+# TODO
+
+# dependencies
+
+# TODO
+```
+</details>
+
+<details><summary>Alpine</summary>
+<!-- Packages updated TODO -->
+
+```shell
+# tools
+
+# TODO
+
+# dependencies
+
+# TODO
+```
 </details>
 
 ### Compilation
