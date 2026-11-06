@@ -174,11 +174,22 @@ sudo xbps-install -S \
 ```shell
 # tools
 
-# TODO
+sudo apk add \
+  build-base \
+  cmake      \
+  git        \
+  ninja      \
+  python3
 
 # dependencies
 
-# TODO
+sudo apk add      \
+  glib-dev        \
+  libvpx-dev      \
+  libwebp-dev     \
+  musl-fts-dev    \
+  openal-soft-dev \
+  sdl2-dev
 ```
 </details>
 
