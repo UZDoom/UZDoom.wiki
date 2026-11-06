@@ -29,10 +29,10 @@ For libraries, you need the development headers of:
 
 Below are a list of packages for a number of distros:
 
+<a name="linux-debian"></a>
 <details><summary>Debian</summary>
 <!-- Packages updated 2026/11/04 -->
 
-#### Debian Linux
 Also valid for Ubuntu / Mint
 ```shell
 # tools
@@ -55,10 +55,10 @@ sudo apt-get install \
 ```
 </details>
 
+<a name="linux-fedora"></a>
 <details><summary>Fedora</summary>
 <!-- Packages updated 2026/11/04 -->
 
-#### Fedora Linux
 ```shell
 # tools
 
@@ -80,10 +80,10 @@ sudo dnf install    \
 ```
 </details>
 
+<a name="linux-arch"></a>
 <details><summary>Arch</summary>
 <!-- Packages updated 2026/11/04 -->
 
-#### Arch Linux
 ```shell
 # tools
 
@@ -105,10 +105,10 @@ pacman -S     \
 ```
 </details>
 
+<a name="linux-suse"></a>
 <details><summary>SUSE</summary>
 <!-- Packages updated TODO -->
 
-#### SUSE Linux
 ```shell
 # tools
 
@@ -120,10 +120,10 @@ pacman -S     \
 ```
 </details>
 
+<a name="linux-void"></a>
 <details><summary>Void</summary>
 <!-- Packages updated 2026/11/04 -->
 
-#### Void Linux
 ```shell
 # tools
 
@@ -145,10 +145,10 @@ sudo xbps-install -S \
 ```
 </details>
 
+<a name="linux-nix"></a>
 <details><summary>Nix</summary>
 <!-- Packages updated TODO -->
 
-#### Nix
 ```shell
 # tools
 
@@ -160,10 +160,10 @@ sudo xbps-install -S \
 ```
 </details>
 
+<a name="linux-gentoo"></a>
 <details><summary>Gentoo</summary>
 <!-- Packages updated TODO -->
 
-#### Gentoo
 ```shell
 # tools
 
@@ -175,10 +175,10 @@ sudo xbps-install -S \
 ```
 </details>
 
+<a name="linux-alpine"></a>
 <details><summary>Alpine</summary>
 <!-- Packages updated TODO -->
 
-#### Alpine
 ```shell
 # tools
 
