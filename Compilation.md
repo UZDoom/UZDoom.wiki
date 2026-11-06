@@ -29,8 +29,7 @@ For libraries, you need the development headers of:
 
 Below are a list of packages for a number of distros:
 
-<a name="linux-debian"></a>
-<details><summary>Debian</summary>
+<details name="linux-debian"><summary>Debian</summary>
 <!-- Packages updated 2026/11/04 -->
 
 Also valid for Ubuntu / Mint
@@ -55,8 +54,7 @@ sudo apt-get install \
 ```
 </details>
 
-<a name="linux-fedora"></a>
-<details><summary>Fedora</summary>
+<details name="linux-fedora"><summary>Fedora</summary>
 <!-- Packages updated 2026/11/04 -->
 
 ```shell
@@ -80,8 +78,7 @@ sudo dnf install    \
 ```
 </details>
 
-<a name="linux-arch"></a>
-<details><summary>Arch</summary>
+<details name="linux-arch"><summary>Arch</summary>
 <!-- Packages updated 2026/11/04 -->
 
 ```shell
@@ -105,8 +102,7 @@ pacman -S     \
 ```
 </details>
 
-<a name="linux-suse"></a>
-<details><summary>SUSE</summary>
+<details name="linux-suse"><summary>SUSE</summary>
 <!-- Packages updated TODO -->
 
 ```shell
@@ -120,8 +116,7 @@ pacman -S     \
 ```
 </details>
 
-<a name="linux-void"></a>
-<details><summary>Void</summary>
+<details name="linux-void"><summary>Void</summary>
 <!-- Packages updated 2026/11/04 -->
 
 ```shell
@@ -145,8 +140,7 @@ sudo xbps-install -S \
 ```
 </details>
 
-<a name="linux-nix"></a>
-<details><summary>Nix</summary>
+<details name="linux-nix"><summary>Nix</summary>
 <!-- Packages updated TODO -->
 
 ```shell
@@ -160,8 +154,7 @@ sudo xbps-install -S \
 ```
 </details>
 
-<a name="linux-gentoo"></a>
-<details><summary>Gentoo</summary>
+<details name="linux-gentoo"><summary>Gentoo</summary>
 <!-- Packages updated TODO -->
 
 ```shell
@@ -175,8 +168,7 @@ sudo xbps-install -S \
 ```
 </details>
 
-<a name="linux-alpine"></a>
-<details><summary>Alpine</summary>
+<details name="linux-alpine"><summary>Alpine</summary>
 <!-- Packages updated TODO -->
 
 ```shell
